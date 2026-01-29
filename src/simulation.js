@@ -65,10 +65,10 @@ class OPDSimulation {
   }
 
   generatePatients() {
-    const firstNames = ['John', 'Sarah', 'Michael', 'Emily', 'David', 'Lisa', 'Robert', 'Jennifer', 'James', 'Maria',
-                       'William', 'Patricia', 'Richard', 'Linda', 'Joseph', 'Barbara', 'Thomas', 'Elizabeth', 'Christopher', 'Susan'];
-    const lastNames = ['Smith', 'Johnson', 'Williams', 'Brown', 'Jones', 'Garcia', 'Miller', 'Davis', 'Rodriguez', 'Martinez',
-                       'Hernandez', 'Lopez', 'Gonzalez', 'Wilson', 'Anderson', 'Thomas', 'Taylor', 'Moore', 'Jackson', 'Martin'];
+    const firstNames = ['Raj', 'Priya', 'Amit', 'Sneha', 'Vikash', 'Kavita', 'Rahul', 'Pooja', 'Suresh', 'Meera',
+                       'Arjun', 'Deepika', 'Ravi', 'Nisha', 'Karan', 'Anita', 'Rohit', 'Shreya', 'Manoj', 'Sita'];
+    const lastNames = ['Sharma', 'Verma', 'Singh', 'Kumar', 'Gupta', 'Agarwal', 'Jain', 'Patel', 'Shah', 'Reddy',
+                       'Yadav', 'Mishra', 'Tiwari', 'Chopra', 'Bansal', 'Sinha', 'Joshi', 'Malhotra', 'Kapoor', 'Saxena'];
 
     const patients = [];
     
@@ -173,7 +173,7 @@ class OPDSimulation {
       }
     }
 
-    this.log(`\n📊 Allocation Summary: ${successCount} successful, ${failureCount} failed\n`);
+    this.log(`\n Allocation Summary: ${successCount} successful, ${failureCount} failed\n`);
   }
 
   getDoctorName(doctorId) {
